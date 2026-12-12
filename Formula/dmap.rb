@@ -1,15 +1,15 @@
 class Dmap < Formula
   desc "Disk usage and safe cleanup for macOS, built for coding agents"
   homepage "https://github.com/redlasha/dmap"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/redlasha/dmap/releases/download/v0.1.0/dmap-aarch64-apple-darwin.tar.xz"
-      sha256 "d941fd4ad17db3b84a7bcbf70f08c97c8317717bc868a57050b8c53917e6bce4"
+      url "https://github.com/redlasha/dmap/releases/download/v0.1.1/dmap-aarch64-apple-darwin.tar.xz"
+      sha256 "9ac937c7944de22934abe12da84bb66875df8d8c244786ac3630d98d503130ae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/redlasha/dmap/releases/download/v0.1.0/dmap-x86_64-apple-darwin.tar.xz"
-      sha256 "0f1658b38e7c516c853f7facfad3fac8567135aff5e9755dd6751121ea61fc8c"
+      url "https://github.com/redlasha/dmap/releases/download/v0.1.1/dmap-x86_64-apple-darwin.tar.xz"
+      sha256 "080522f8b8a078a886839a85f0bb670c35f9b62872b8b882d48f214cb7c59571"
     end
   end
   license "MIT"
